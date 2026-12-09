@@ -322,14 +322,20 @@ PrivSecure was developed to fulfill the requirements of the **Community Engageme
 
 ---
 
-## 10. Authors & Acknowledgments
+## 10. Project Contributors & Acknowledgments
 
-- **Developed By**: Ramanand Dubey, Ankit Shrivastava, and the PrivSecure Project Team.
+This project was collaboratively developed with contributions from both team members.
+
+| Contributor | Role |
+|---|---|
+| Ankit Shrivastava | Developer |
+| [Friend's Full Name] | Developer & Contributor |
+
+### Acknowledgments
 - **Community Partner**: Digital Wellness and Cybersecurity Awareness Initiative.
 - **Technologies Used**: Google Gemini API, Cloudflare Workers, Firebase Authentication, React & Vite.
 
----
-
+We sincerely acknowledge the collaborative efforts, technical contributions, and teamwork that made PrivSecure possible.
 ## 11. Live Production Deployment
 
 - **Live URL**: [https://privsecure.digitalshield-api.workers.dev](https://privsecure.digitalshield-api.workers.dev)
