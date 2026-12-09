@@ -329,7 +329,7 @@ This project was collaboratively developed with contributions from both team mem
 | Contributor | Role |
 |---|---|
 | Ankit Shrivastava | Developer |
-| [Friend's Full Name] | Developer & Contributor |
+| [Ramanand Dubey] | Developer & Contributor |
 
 ### Acknowledgments
 - **Community Partner**: Digital Wellness and Cybersecurity Awareness Initiative.
